@@ -1,0 +1,47 @@
+.UploadWrap {
+    align-items: center;
+    gap: 0.6rem;
+    display: flex;
+    width: 100%;
+    position: relative;
+}
+
+.UploadClose {
+    position: absolute;
+    right: 0.8rem;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+}
+
+.ButtonUpload {
+    cursor: pointer;
+
+    button {
+        pointer-events: none;
+    }
+}
+
+.FileName {
+    width: 100%;
+    color: var(--txt-dark-pri);
+    flex: 1;
+    padding: 0.8rem 1.2rem;
+    border: 0.1rem solid var(--gray-300);
+    height: 3.2rem;
+}
+
+.FileInput {
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    position: absolute;
+    width: 0.1rem;
+    height: 0.1rem;
+    white-space: nowrap;
+    clip-path: polygon(0 0, 0 0, 0 0);
+}
+
+.UploadWrap .UploadedFile {
+    text-decoration: underline;
+    text-underline-offset: 0.2rem;
+}

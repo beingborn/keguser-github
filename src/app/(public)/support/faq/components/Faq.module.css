@@ -1,0 +1,6 @@
+.FaqAnswer {
+    padding: 1.2rem 1.6rem;
+    color: var(--txt-dark-pri);
+    background-color: var(--bg-dark-card);
+    border-radius: 0.8rem;
+}

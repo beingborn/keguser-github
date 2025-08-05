@@ -1,0 +1,60 @@
+.Accordion {
+    /* Base */
+    border-radius: 1.2rem;
+
+    .AccordionTitle {
+        font-size: var(--font-lv8);
+        font-weight: 600;
+    }
+
+    .AccordionHeader {
+        display: flex;
+        justify-content: space-between;
+        padding: 1.2rem;
+    }
+
+    .AccordionTrigger {
+        transition: all 0.3s ease-in-out;
+        background-color: transparent;
+        font-size: 0;
+
+        &.isActive {
+            transform: rotate(-180deg);
+        }
+    }
+
+    &.dialog {
+        background-color: var(--bg-white-card);
+
+        .AccordionTitle {
+            color: var(--txt-white-pri);
+        }
+    }
+
+    .AccordionPanel {
+        overflow: hidden;
+        height: 0;
+        transition: height 0.3s ease-in-out;
+
+        &.isActive {
+            height: var(--content-height);
+        }
+    }
+}
+
+/* Variant */
+.Accordion.default {
+    background-color: var(--bg-dark-card);
+}
+.Accordion.default .AccordionPanelInner {
+    padding: 0 1.6rem 1.2rem 1.6rem;
+}
+.Accordion.faq {
+    border-radius: 0;
+}
+.Accordion.faq .AccordionHeader {
+    border-bottom: 0.1rem solid var(--line-dark);
+}
+.Accordion.faq .AccordionPanelInner {
+    margin-top: 1.2rem;
+}

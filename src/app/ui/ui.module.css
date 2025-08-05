@@ -1,0 +1,31 @@
+.uiConts {
+    display: flex;
+    gap: 2.4rem;
+    flex-direction: column;
+    margin: 1.2rem 4.8rem 2.4rem;
+
+    .uiTitle {
+        font-size: 3.6rem;
+        color: #fff;
+    }
+
+    > div {
+        padding-bottom: 3.6rem;
+        border-bottom: 0.1rem solid #eee;
+
+        > .uiList {
+            display: flex;
+            gap: 1rem;
+            flex-direction: column;
+        }
+
+        > .uiList a {
+            font-size: var(--font-lv5);
+            transition: 0.3s;
+        }
+
+        > .uiList a:hover {
+            color: #eee;
+        }
+    }
+}

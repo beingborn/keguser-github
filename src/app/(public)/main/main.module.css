@@ -1,0 +1,291 @@
+/* Top Banner */
+.TopBanner {
+    background-color: var(--pri-main);
+
+    .TopBannerInner {
+        position: relative;
+        height: 4.4rem;
+    }
+}
+
+/* Bottom Banner */
+.BottomBanner {
+    width: 100%;
+    overflow: hidden;
+    background-color: #044b92;
+    width: 100%;
+    border-radius: 1.2rem;
+}
+.BottomBannerInner {
+    padding: 2.4rem 6rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.BottomBannerImgCaption {
+    text-align: left;
+}
+.BottomBannerTitle {
+    font-size: var(--font-lv2);
+    line-height: 1.3;
+    margin-bottom: 2rem;
+}
+.BottomBannerLink {
+    font-size: var(--font-lv7);
+    display: flex;
+    align-items: center;
+    color: var(--txt-dark-pri);
+    font-weight: 500;
+}
+
+/* Banner Swiper */
+.BannerSwiperImg {
+    width: 100%;
+    padding-top: calc(100% * 140 / 1200);
+}
+
+.BannerSwiperImgCaption {
+    position: absolute;
+    top: 50%;
+    left: 6rem;
+    transform: translateY(-50%);
+    z-index: 1;
+    text-align: left;
+}
+
+.BannerSwiperSubTitle {
+    font-size: var(--font-lv6);
+    color: var(--txt-dark-sec);
+}
+
+.BannerSwiperTitle {
+    font-size: 2.8rem;
+    color: #fff;
+    font-weight: 600;
+    margin-top: 0.2rem;
+}
+
+/* Section Base */
+.section {
+    width: 100%;
+    text-align: center;
+
+    &:not(.Hero) {
+        margin-top: 10rem;
+    }
+}
+
+/* Section Hero */
+section.Hero {
+    height: 59.6rem;
+    background-color: #22232c;
+    margin-bottom: 8rem;
+    overflow-y: hidden;
+}
+
+.HeroInner {
+    max-width: 96.4rem;
+    margin: 0 auto;
+    position: relative;
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding-top: 4rem;
+
+    &:has(.HeroSurvey) {
+        padding-bottom: 2.4rem;
+    }
+}
+
+.HeroLeft {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 3.2rem;
+}
+
+.HeroText {
+    font-size: var(--font-lv2);
+    font-weight: 700;
+    line-height: 1.3;
+    text-align: left;
+
+    &.Accent {
+        color: var(--pri-light);
+    }
+}
+
+.HeroSurvey {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 1.6rem;
+
+    .HeroSurveyTitle {
+        font-size: var(--font-lv5);
+        line-height: normal;
+    }
+
+    .HeroSurveyBox {
+        max-height: 23.2rem;
+        overflow-y: auto;
+
+        &::-webkit-scrollbar {
+            display: none;
+        }
+    }
+}
+
+.RollingBannerWrapper {
+    height: 100%;
+    position: absolute;
+    top: 0;
+    right: 0;
+    overflow: hidden;
+
+    &:hover .RollingBanner {
+        animation-play-state: paused;
+    }
+}
+.RollingBanner {
+    animation: scrolling 10s linear infinite;
+}
+
+@keyframes scrolling {
+    0% {
+        transform: translateY(0);
+    }
+    100% {
+        transform: translateY(-100%);
+    }
+}
+
+.MainSectionTitle {
+    margin-bottom: 1.6rem;
+}
+
+/* Quick Icon */
+.QuickMenuList {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6.4rem;
+}
+
+.QuickMenuItem {
+    > a {
+        display: flex;
+        flex-direction: column;
+        gap: 1.2rem;
+        font-size: var(--font-lv7);
+        font-weight: 600;
+    }
+}
+
+.QuickIcon {
+    border-radius: 3rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 8rem;
+    aspect-ratio: 1;
+    background-color: rgba(100, 148, 195, 0.1);
+}
+
+/* BestLoadMap */
+.BestRoadMap {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 2rem;
+    row-gap: 3.2rem;
+}
+
+/* WishList : 찜한 강의 */
+.WishListCard {
+    display: flex;
+    max-width: 80rem;
+    align-items: end;
+    margin: 0 auto;
+    position: relative;
+    padding-top: 3rem;
+
+    .WishListCardImg {
+        position: absolute;
+        left: 0;
+    }
+
+    .WishListCardDesc {
+        margin-top: 0.8rem;
+        margin-bottom: 2.8rem;
+    }
+    .WishListCardBox {
+        min-height: 23.2rem;
+
+        /* Padding-left : Card Width + Padding */
+        padding: 2.4rem 3.2rem 2.4rem calc(22rem + 3.2rem);
+        display: flex;
+        flex-direction: column;
+        gap: 0.4rem;
+
+        text-align: left;
+        border-radius: 2rem;
+        background-color: var(--bg-dark-box);
+        flex-grow: 1;
+    }
+}
+
+/* BestPick */
+.BestPick {
+    width: 100%;
+    max-width: 128rem;
+    margin: 0 auto;
+}
+
+.BestPickPanel {
+    position: relative;
+}
+
+/* FloatingMenu */
+.FloatingMenu {
+    position: fixed;
+    bottom: 4rem;
+    right: 4rem;
+    z-index: 999;
+    display: flex;
+    flex-direction: column;
+    gap: 1.6rem;
+
+    .FloatingMenuBtn {
+        width: 5.6rem;
+        aspect-ratio: 1;
+        display: inline-flex;
+        justify-content: center;
+        align-items: center;
+        border-radius: 50%;
+
+        &:not(.TopBtn) {
+            background-color: var(--pri-main);
+        }
+
+        &.TopBtn {
+            background-color: var(--txt-white-pri);
+            opacity: 0;
+            transition: all 0.3s ease-in-out;
+            transform: translateY(20px);
+
+            &.isActive {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        &.LoginTest {
+            font-size: 1.3rem;
+            font-weight: 700;
+
+            &.isActive {
+                background-color: var(--point-pink-main);
+            }
+        }
+    }
+}

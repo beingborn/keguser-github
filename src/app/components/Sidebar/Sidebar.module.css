@@ -1,0 +1,63 @@
+.SidebarWrapper {
+    width: 100%;
+
+    > ul {
+        display: flex;
+        flex-direction: column;
+        gap: 0.4rem;
+    }
+}
+
+.SidebarButton {
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: space-between;
+    font-weight: 600;
+    padding: 1.2rem;
+    border-radius: 1.2rem;
+    transition: all 0.3s ease-in-out;
+    font-size: 1.6rem;
+
+    > svg {
+        transition: all 0.3s ease-in-out;
+    }
+
+    &.isActive {
+        background-color: var(--bg-dark-box);
+
+        > svg {
+            transform: rotate(-180deg);
+        }
+    }
+}
+
+.SidebarSubList {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    height: 0;
+    transition: height 0.3s ease-in-out;
+
+    &.isVisible {
+        height: var(--content-height);
+    }
+}
+
+.SidebarSubItem {
+    &:first-child {
+        margin-top: 0.4rem;
+    }
+    > a {
+        display: block;
+        padding: 1.2rem 2.4rem;
+        color: var(--txt-dark-sec);
+        transition: all 0.3s ease-in-out;
+
+        &:not(.isActive):hover,
+        &.isActive {
+            color: var(--txt-dark-pri);
+            font-weight: 700;
+        }
+    }
+}

@@ -1,0 +1,86 @@
+.HeaderWrapper {
+    position: sticky;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: var(--bg-dark);
+    z-index: var(--header-zIndex);
+}
+
+.HeaderInner {
+    padding: 1.6rem 0;
+}
+
+.HeaderUtils {
+    display: flex;
+    align-items: center;
+    margin-left: auto;
+
+    .RegisterLink {
+        font-size: var(--font-lv8);
+        color: var(--txt-dark-thr);
+    }
+
+    .HeaderUtilButton {
+        display: block;
+        position: relative;
+        overflow: visible;
+
+        &.Alarm {
+            .Dot {
+                display: block;
+                width: 0.6rem;
+                aspect-ratio: 1;
+                border-radius: 10rem;
+                position: absolute;
+                top: 0.5rem;
+                right: 0.4rem;
+                background-color: var(--point-pink-main);
+            }
+        }
+
+        &.Cart {
+            .ItemCount {
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+                position: absolute;
+                left: 1.7rem;
+                top: 0;
+                padding: 0 0.6rem;
+                border-radius: 50%;
+                height: 1.8rem;
+                background-color: var(--point-pink-main);
+                font-size: var(--font-lv9);
+                font-weight: 700;
+            }
+        }
+    }
+}
+
+.HeaderSearch {
+    position: relative;
+
+    .HeaderSearchInput {
+        width: 36rem;
+        padding: 0 1.6rem;
+        background-color: var(--bg-dark-box);
+        border-radius: 10rem;
+        height: 3.6rem;
+        color: #fff;
+        font-size: var(--font-lv8);
+        padding-left: 4.6rem;
+
+        &::placeholder {
+            color: var(--txt-dark-thr);
+        }
+    }
+
+    .HeaderSearchIco {
+        position: absolute;
+        font-size: 0;
+        top: 50%;
+        left: 1.6rem;
+        transform: translateY(-50%);
+    }
+}

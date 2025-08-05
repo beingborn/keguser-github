@@ -1,0 +1,23 @@
+.Row {
+    display: grid;
+    width: 100%;
+    grid-template-columns: repeat(var(--columns), 1fr);
+    column-gap: var(--spacing);
+    row-gap: var(--rowGap);
+}
+
+/* Flex Wrap 방지 (칼럼 사이즈 - 간격) */
+.Col {
+    display: flex;
+    flex-direction: column;
+    min-width: var(--colSize);
+    grid-column: span var(--span);
+    height: 100%;
+}
+
+.RatioGrid {
+    display: grid;
+    width: 100%;
+    grid-template-columns: repeat(10, 1fr);
+    gap: var(--spacing);
+}

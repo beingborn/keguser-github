@@ -1,0 +1,44 @@
+.SummaryCard {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+    gap: 2rem;
+}
+
+.SummaryHeader {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+    align-items: center;
+}
+
+.SummaryStats {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 1.4rem;
+
+    > span {
+        color: var(--txt-dark-sec);
+    }
+
+    > strong {
+        color: var(--txt-dark-pri);
+    }
+
+    & + & {
+        margin-top: 0.8rem;
+    }
+}
+
+.SummaryProgressBar {
+    width: 20.8rem;
+    height: 0.4rem;
+}
+
+.LecturerImage {
+    border-radius: 50%;
+    overflow: hidden;
+}

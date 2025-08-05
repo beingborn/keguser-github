@@ -1,0 +1,52 @@
+.Term {
+    /* 제 N장 */
+    h3 {
+        font-size: var(--font-lv4);
+        margin-bottom: 2.8rem;
+
+        &:not(:first-child) {
+            margin-top: 4.8rem;
+        }
+    }
+
+    /* 제 N조 */
+    h4 {
+        font-size: var(--font-lv6);
+        margin-bottom: 1.6rem;
+    }
+
+    /* 정의 > 리스트 */
+    p ~ .TermList {
+        margin-top: 2.4rem;
+    }
+
+    p,
+    .TermList {
+        color: var(--txt-dark-sec);
+    }
+
+    /* 조항 간격 */
+    section + section {
+        margin-top: 3.2rem;
+    }
+
+    table {
+        margin-top: 1.2rem;
+    }
+}
+
+.TermList > li {
+    text-indent: -2.4rem;
+    padding-left: 2.4rem;
+}
+.TermList > li + li {
+    margin-top: 0.8rem;
+}
+
+/* 조항 세부 리스트 > 리스트 */
+.TermList > li > ul {
+    margin-top: 1.2rem;
+}
+.TermList > li > ul > li + li {
+    margin-top: 0.4rem;
+}

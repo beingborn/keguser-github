@@ -1,0 +1,11 @@
+export { default as HeroSection } from './HeroSection';
+export { default as QuickMenuSection } from './QuickMenuSection';
+export { default as BestClassSection } from './BestClassSection';
+export { default as BestPickSection } from './BestPickSection';
+export { default as BestRoadMapSection } from './BestRoadMapSection';
+export { default as BottomBannerSection } from './BottomBannerSection';
+export { default as CustomClassSection } from './CustomClassSection';
+export { default as FreeClassSection } from './FreeClassSection';
+export { default as EventBannerSection } from './EventBannerSection';
+export { default as ReservationSection } from './ReservationSection';
+export { default as WishListSection } from './WishListSection';

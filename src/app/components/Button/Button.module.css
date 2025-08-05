@@ -1,0 +1,191 @@
+.ButtonGroup {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+.Button {
+    display: inline-flex;
+    gap: 0.8rem;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    transition: 0.3s ease-in-out;
+    cursor: pointer;
+    border-radius: 1.2rem;
+    font-weight: 600;
+
+    &:disabled {
+        background-color: var(--bg-dark-label);
+        color: var(--txt-dark-disabled);
+    }
+
+    &.full {
+        width: 100%;
+    }
+
+    /* Size */
+    &.xs {
+        min-width: 4rem;
+        font-size: var(--font-lv8);
+        padding: 0.35rem 1.2rem;
+        border-radius: 0.6rem;
+    }
+
+    &.sm {
+        min-width: 4rem;
+        padding: 0.75rem 1.2rem;
+        font-size: var(--font-lv8);
+
+        &.fixedWidth {
+            width: 12.8rem;
+            min-height: 3.6rem;
+        }
+    }
+
+    &.md {
+        font-size: var(--font-lv7);
+        padding: 1.2rem 3.2rem;
+
+        &.fixedWidth {
+            width: 12.8rem;
+            min-height: 3.6rem;
+            font-size: var(--font-lv8);
+        }
+    }
+
+    &.lg {
+        padding: 1.6rem 3.6rem;
+        font-size: var(--font-lv6);
+
+        &.fixedWidth {
+            width: 22.4rem;
+            min-height: 4.8rem;
+            font-size: var(--font-lv7);
+        }
+    }
+
+    &.fixedWidth {
+        padding: 0;
+    }
+
+    &.border {
+        border-width: 0.1rem;
+        border-style: solid;
+    }
+
+    &.search {
+        padding: 0 2rem;
+    }
+}
+
+/* Option Button */
+.OptionButton {
+    background-color: var(--bg-dark-card);
+    font-weight: 500;
+    transition: all 0.3s ease-in-out;
+    border-radius: 1.2rem;
+    flex: 1;
+    padding: 2.4rem 2rem;
+    font-size: var(--font-lv6);
+    border: 0.2rem solid transparent;
+
+    &:hover {
+        background-color: var(--bg-dark-box);
+    }
+
+    &.isActive {
+        border-color: var(--pri-light);
+        font-weight: 700;
+        color: var(--pri-light);
+    }
+}
+
+/* Text Button */
+.TextButton {
+    display: flex;
+    align-items: center;
+    font-size: inherit;
+}
+
+.BottomActionGroup {
+    margin-top: 3.2rem;
+    justify-content: center;
+
+    /* Position */
+    &.left {
+        justify-content: start;
+    }
+
+    /* Flexible */
+    &.flexible > button {
+        flex: 1;
+    }
+}
+
+.IconButton {
+    display: flex;
+    align-items: center;
+    border-radius: 0.8rem;
+    padding: 0.8rem;
+    transition: 0.3s ease-in-out;
+}
+
+label + .Button {
+    margin-top: 0.4rem;
+}
+
+/* varints - filled */
+.primary {
+    background: var(--pri-main);
+    color: #fff;
+
+    &.outline {
+        border: 0.1rem solid var(--pri-main);
+        background-color: #fff;
+        color: var(--pri-main);
+    }
+}
+
+.secondary {
+    background: var(--bg-dark-box);
+    color: #fff;
+
+    &.border {
+        color: var(--pri-light);
+        border-color: var(--pri-light);
+    }
+}
+
+.pointRed {
+    background: var(--point-red-main);
+    color: #fff;
+}
+
+.pointYellow {
+    background: var(--point-yellow-main);
+    color: #fff;
+}
+
+.light {
+    background: var(--txt-dark-sec);
+    color: var(--txt-dark-sec);
+}
+
+.gray {
+    background: var(--line-white);
+    color: var(--txt-white-pri);
+}
+
+/* variants - Round */
+.round {
+    border-radius: 30rem;
+}
+
+.fullWidth {
+    width: 100%;
+}
+
+.fullHeight {
+    height: 100%;
+}

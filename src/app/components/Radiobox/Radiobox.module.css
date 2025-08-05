@@ -1,0 +1,59 @@
+.RadioboxGroup {
+    display: flex;
+
+    /* Direction */
+    &.row {
+        flex-direction: row;
+        gap: 1.2rem;
+        align-items: center;
+        flex-wrap: wrap;
+    }
+    &.col {
+        flex-direction: column;
+        gap: 0.8rem;
+    }
+}
+
+.Radiobox {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 0.1rem solid var(--gray-300);
+    position: relative;
+    width: 2.2rem;
+    background-color: var(--bg-white-card);
+    cursor: pointer;
+    border-radius: 50%;
+    appearance: none;
+    -webkit-appearance: none;
+    aspect-ratio: 1;
+    margin: 0;
+    padding: 0;
+
+    &:checked {
+        background-color: var(--pri-main);
+
+        &::after {
+            display: block;
+        }
+    }
+
+    &::after {
+        display: none;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        width: 1rem;
+        background-color: var(--bg-dark);
+        content: '';
+        border-radius: 50%;
+        aspect-ratio: 1;
+        transform: translate(-50%, -50%);
+    }
+}
+
+.RadioboxLabel {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+}

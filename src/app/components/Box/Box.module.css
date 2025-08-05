@@ -1,0 +1,13 @@
+.Box {
+    /* With Flex, Grid */
+    flex-grow: 1;
+
+    /* background */
+    background-color: var(--bg);
+
+    /* radius */
+    border-radius: var(--radius);
+
+    /* padding */
+    padding: var(--padding);
+}

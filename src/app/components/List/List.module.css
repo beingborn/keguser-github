@@ -1,0 +1,77 @@
+.List {
+    display: flex;
+    align-items: start;
+    flex-direction: column;
+    width: 100%;
+}
+
+.ListItem {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.ListTitle {
+    white-space: nowrap;
+    overflow: hidden;
+    font-weight: 400;
+    text-overflow: ellipsis;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+    line-clamp: 1;
+}
+
+.ListDate {
+    color: var(--txt-dark-sec);
+    font-weight: 400;
+}
+
+.ListDate.isRecent {
+    &::after {
+        content: '';
+        width: 0.4rem;
+        margin-left: 0.4rem;
+        vertical-align: top;
+        aspect-ratio: 1;
+        border-radius: 50%;
+        display: inline-block;
+        background-color: var(--point-red-main);
+    }
+}
+
+/* Variants */
+.List.default {
+    gap: 0.8rem;
+
+    .ListTitle {
+        max-width: 90%;
+    }
+}
+
+.List.line {
+    .ListItem {
+        justify-content: start;
+        gap: 0.8rem;
+    }
+    .ListItem:nth-child(1) {
+        padding-bottom: 1.2rem;
+    }
+    .ListItem:not(:nth-child(1)) {
+        padding-block: 1.2rem;
+        border-top: 0.1rem solid var(--txt-dark-thr);
+    }
+    .ListDate {
+        margin-left: auto;
+    }
+}
+
+.ListMore {
+    color: var(--txt-dark-thr);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 4.4rem;
+    border-top: 0.1rem solid var(--line-dark);
+    border-bottom: 0.1rem solid var(--line-dark);
+    width: 100%;
+}

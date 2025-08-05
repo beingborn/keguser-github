@@ -1,0 +1,41 @@
+.PaginationWrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+.Pagination {
+    display: flex;
+    gap: 0.8rem;
+    align-items: center;
+}
+
+.PaginationItem {
+    font-size: 0;
+
+    > a {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 3.2rem;
+        border-radius: 0.6rem;
+        font-size: var(--font-lv7);
+        font-weight: 500;
+        transition: all 0.3s ease-in-out;
+        aspect-ratio: 1;
+        color: var(--txt-dark-sec);
+    }
+
+    &.isActive {
+        > a {
+            background-color: var(--pri-main);
+            color: var(--txt-dark-pri);
+        }
+    }
+
+    &:not(.PaginationNum) {
+        background-color: var(--bg-dark-box);
+        border-radius: 0.6rem;
+    }
+}

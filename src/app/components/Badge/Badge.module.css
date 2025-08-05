@@ -1,0 +1,122 @@
+.Badge {
+    display: inline-flex;
+    padding: 0.2rem 0.6rem;
+
+    font-size: var(--font-lv9);
+    font-weight: 600;
+    color: var(--txt-dark-pri);
+    cursor: default;
+    border-radius: 0.4rem;
+
+    /* Variant */
+    &.primary {
+        background-color: var(--pri-main);
+    }
+    &.pointPink {
+        background-color: var(--point-pink-main);
+    }
+    &.secondary {
+        background-color: var(--bg-dark-box);
+    }
+    &.gray {
+        background-color: var(--txt-dark-thr);
+    }
+
+    &.free {
+        background-color: var(--point-pink-main);
+        color: var(--txt-dark-pri);
+        border-radius: 0.3rem;
+    }
+
+    /* Position */
+    &.top-left {
+        position: absolute;
+        top: var(--offset);
+        left: var(--offset);
+    }
+
+    &.top-right {
+        position: absolute;
+        top: var(--offset);
+        right: var(--offset);
+    }
+
+    &.static {
+        position: static;
+    }
+}
+
+.RankBadge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 5.2rem;
+    aspect-ratio: 1;
+    border-radius: 1.2rem 0;
+    font-size: var(--font-lv4);
+    font-weight: 600;
+
+    /* Variant */
+    background-color: var(--txt-white-pri);
+
+    &.accent {
+        background-color: var(--point-pink-main);
+    }
+
+    /* Position */
+    &.top-left {
+        position: absolute;
+        top: var(--offset);
+        left: var(--offset);
+    }
+}
+
+.BadgeRank {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-top-left-radius: inherit;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -1;
+    width: 3.6rem;
+    height: 3.6rem;
+    background-color: var(--pri-darker);
+    line-height: 1;
+    border-radius: 0.2rem;
+}
+
+.BadgeButton {
+    position: absolute;
+    top: 1.2rem;
+    right: 1.2rem;
+}
+
+.DdayBadge {
+    display: inline-flex;
+    align-items: center;
+    flex-direction: column;
+    overflow: hidden;
+    min-width: 7.2rem;
+    background-color: #fff;
+    border-radius: 1.2rem;
+
+    .DdayDate {
+        padding: 0.4rem;
+        width: 100%;
+        background-color: var(--point-pink-main);
+        font-size: var(--font-lv8);
+        font-weight: 600;
+        line-height: normal;
+        text-align: center;
+    }
+
+    .DdayRemain {
+        padding: 0.8rem;
+        font-size: var(--font-lv6);
+        font-weight: 700;
+        line-height: normal;
+        color: var(--point-pink-main);
+    }
+}

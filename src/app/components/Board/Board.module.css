@@ -1,0 +1,47 @@
+.BoardView {
+    width: 100%;
+    border-bottom: 0.1rem solid var(--line-dark);
+}
+
+.BoardViewHeader {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+    padding: 1.6rem;
+    border-bottom: 0.1rem solid var(--line-dark);
+
+    .BoardViewInfo {
+        display: flex;
+        align-items: center;
+        gap: 2rem;
+
+        > span {
+            color: var(--txt-dark-pri);
+        }
+    }
+}
+
+.BoardViewBody {
+    padding: 2rem 1.6rem;
+    color: var(--txt-dark-pri);
+    max-width: 48rem;
+
+    img {
+        margin-bottom: 2rem;
+    }
+}
+
+.BoardViewMetaList {
+    margin-top: 1.6rem;
+
+    > li {
+        display: flex;
+        align-items: center;
+        gap: 1.2rem;
+    }
+}
+
+.BoardAttachFile {
+    color: var(--txt-dark-sec);
+    text-decoration: underline;
+}

@@ -1,0 +1,33 @@
+/* Sidebar Layout */
+.AsideWrapper {
+    width: 22.8rem;
+    display: flex;
+    flex-direction: column;
+    gap: 3.2rem;
+}
+
+.AsideWrapper h2 {
+    margin-bottom: 3.2rem;
+}
+
+.AsideContent {
+    min-width: 0;
+    width: 100%;
+
+    article + article {
+        margin-top: 3.2rem;
+    }
+}
+
+.AsideWrapper ~ .AsideContent {
+    /* 26rem === Aside width + Aside Gap */
+    max-width: calc(100% - 26rem);
+}
+
+/* ResultPage Layout */
+.ResultLayoutInner {
+    text-align: center;
+}
+.ResultLayoutHeader {
+    margin-bottom: 4rem;
+}

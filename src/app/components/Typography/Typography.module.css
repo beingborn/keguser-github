@@ -1,0 +1,83 @@
+/* size weight, align, color */
+.Title {
+    display: flex;
+    color: #fff;
+
+    &.lv0 {
+        font-size: var(--font-lv0);
+    }
+    &.lv1 {
+        font-size: var(--font-lv1);
+    }
+    &.lv2 {
+        font-size: var(--font-lv2);
+    }
+    &.lv3 {
+        font-size: var(--font-lv3);
+    }
+    &.lv4 {
+        font-size: var(--font-lv4);
+    }
+    &.lv5 {
+        font-size: var(--font-lv5);
+    }
+    &.lv6 {
+        font-size: var(--font-lv6);
+    }
+    &.lv7 {
+        font-size: var(--font-lv7);
+    }
+    &.lv8 {
+        font-size: var(--font-lv8);
+    }
+    &.lv9 {
+        font-size: var(--font-lv9);
+    }
+
+    &.bold {
+        font-weight: 700;
+    }
+
+    &.medium {
+        font-weight: 500;
+    }
+
+    &.light {
+        font-weight: 300;
+    }
+
+    &.left {
+        text-align: left;
+        justify-content: start;
+    }
+
+    &.center {
+        text-align: center;
+        justify-content: center;
+    }
+
+    &.right {
+        text-align: right;
+        justify-content: end;
+    }
+
+    &.primary {
+        color: var(--pri-main);
+    }
+
+    &.secondary {
+        color: var(--sec-main);
+    }
+
+    &.pointRed {
+        color: var(--point-red);
+    }
+
+    &.pointYellow {
+        color: var(--point-yellow-main);
+    }
+}
+
+.BodyText {
+    white-space: pre-line;
+}

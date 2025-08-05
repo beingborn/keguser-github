@@ -1,0 +1,95 @@
+.FlexBox {
+    display: flex;
+
+    /* Gap */
+    &.gap {
+        gap: var(--gap, 0);
+    }
+
+    &.inlineFlex {
+        display: inline-flex;
+    }
+
+    /* Justify */
+    &.justifyStart {
+        justify-content: flex-start;
+    }
+
+    &.justifyCenter {
+        justify-content: center;
+    }
+
+    &.justifyBetween {
+        justify-content: space-between;
+    }
+
+    &.justifyEnd {
+        justify-content: flex-end;
+    }
+
+    /* Align */
+    &.alignStart {
+        align-items: flex-start;
+    }
+
+    &.alignCenter {
+        align-items: center;
+    }
+
+    &.alignEnd {
+        align-items: flex-end;
+    }
+
+    /* Wrap */
+    &.wrap {
+        flex-wrap: wrap;
+    }
+
+    &.nowrap {
+        flex-wrap: nowrap;
+    }
+
+    /* Direction */
+    &.row {
+        flex-direction: row;
+    }
+
+    &.col {
+        flex-direction: column;
+    }
+
+    /* Grow */
+    &.grow {
+        flex-grow: 1;
+    }
+
+    &.full {
+        width: 100%;
+    }
+
+    /* variant */
+    &.inner {
+        max-width: calc(120rem + 3.2rem);
+        padding-left: 1.6rem;
+        padding-right: 1.6rem;
+        margin: 0 auto;
+        width: 100%;
+
+        /* Size */
+        &.sm {
+            max-width: 56rem;
+            padding: 0;
+        }
+
+        /* Position */
+        &.left {
+            margin: 0;
+            margin-right: auto;
+        }
+
+        &.right {
+            margin: 0;
+            margin-left: auto;
+        }
+    }
+}

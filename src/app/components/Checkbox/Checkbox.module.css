@@ -1,0 +1,128 @@
+.CheckboxGroup {
+    display: flex;
+
+    /* Direction */
+    &.row {
+        flex-direction: row;
+        gap: 1.2rem;
+        align-items: center;
+        flex-wrap: wrap;
+    }
+    &.col {
+        flex-direction: column;
+        gap: 0.8rem;
+    }
+}
+
+.Checkbox {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    width: 2rem;
+    background-color: var(--bg-white-card);
+    cursor: pointer;
+    border-radius: 0.25rem;
+    appearance: none;
+    -webkit-appearance: none;
+    aspect-ratio: 1;
+
+    &:checked {
+        background-color: var(--pri-main);
+    }
+
+    &:checked::before {
+        display: inline-block;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        width: 2rem;
+        height: 2rem;
+        background: url(/svg/ico_arrow_checkbox.svg) no-repeat center;
+        color: #fff;
+        content: '';
+        transform: translate(-50%, -50%);
+    }
+
+    &:focus-visible {
+        outline-width: 0.2rem;
+        outline-style: solid;
+        outline-color: var(--pri-light);
+    }
+}
+
+.CheckboxLabel {
+    display: inline-flex;
+    gap: 0.8rem;
+    align-items: center;
+}
+
+.Chip {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 0.2rem solid transparent;
+    background-color: var(--bg-dark-card);
+    font-weight: 500;
+    transition: background-color 0.3s ease-in-out, border-color 0.3s ease-in-out;
+    cursor: pointer;
+    border-radius: 1.2rem;
+    text-align: center;
+    box-sizing: border-box;
+
+    &:has(input[type='checkbox']:checked) {
+        border-color: var(--pri-light);
+        font-weight: 700;
+        color: var(--pri-light);
+    }
+
+    &:hover {
+        background-color: var(--bg-dark-box);
+    }
+
+    /* Variant */
+    &.survey {
+        width: 100%;
+        justify-content: start;
+        padding: 0.8rem 1.6rem;
+        font-size: var(--font-lv7);
+        font-weight: 400;
+    }
+
+    &.survey,
+    &.filter {
+        &:has(input[type='checkbox']:checked) {
+            border-color: transparent;
+            background-color: var(--pri-main);
+            color: #fff;
+        }
+    }
+
+    /* Size */
+    &.sm {
+        padding: 0.6rem 2rem;
+        min-width: 5.4rem;
+        font-size: var(--font-lv7);
+    }
+
+    &.md {
+        flex: 1;
+        height: 6rem;
+        font-size: var(--font-lv6);
+    }
+
+    &.lg {
+        flex: 1;
+        padding: 2.4rem 2rem;
+        font-size: var(--font-lv6);
+    }
+
+    /* Full */
+    &.full {
+        width: 100%;
+    }
+
+    input[type='checkbox'] {
+        display: none;
+    }
+}

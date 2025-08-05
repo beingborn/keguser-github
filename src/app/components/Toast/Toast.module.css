@@ -1,0 +1,54 @@
+.Toast {
+    display: flex;
+    flex-direction: row;
+    gap: 1.2rem;
+    align-items: center;
+    padding: 2.4rem 2.4rem 1.6rem;
+    min-width: 35rem;
+    position: absolute;
+    right: 50%;
+    bottom: 5rem;
+    z-index: calc(1000 - var(--toast-index));
+    width: 100%;
+    max-width: fit-content;
+    color: #eee;
+    background: #f1e9ea;
+    background-clip: padding-box;
+    color: var(--color-gray-900);
+    transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.5s;
+    cursor: default;
+    box-sizing: border-box;
+    border-radius: 0.8rem;
+
+    &[data-expanded] {
+        transform: translateX(var(--toast-swipe-movement-x)) translateY(var(--offset-y));
+    }
+
+    &[data-starting-style],
+    &[data-ending-style] {
+        transform: translateY(150%);
+    }
+}
+
+.Icon {
+    font-size: var(--font-lv4);
+}
+
+.Title {
+    color: #4e4747;
+    font-size: var(--font-lv6);
+    font-weight: 600;
+}
+
+.Description {
+    color: #3f3c3c;
+}
+
+.Close {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: 1.2rem;
+    right: 1.2rem;
+}

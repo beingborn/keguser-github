@@ -1,0 +1,38 @@
+.CircleWrapper {
+    aspect-ratio: 1;
+
+    /* Size */
+    &.sm {
+        width: 8rem;
+
+        .CirclePercent {
+            font-size: var(--font-lv6);
+        }
+
+        .CircleValue {
+            font-size: var(--font-lv9);
+        }
+    }
+
+    &.md {
+        width: 12.4rem;
+
+        .CirclePercent {
+            font-size: var(--font-lv4);
+        }
+        .CircleValue {
+            font-size: var(--font-lv7);
+        }
+    }
+
+    &.lg {
+        width: 16rem;
+
+        .CirclePercent {
+            font-size: var(--font-lv3);
+        }
+        .CircleValue {
+            font-size: var(--font-lv5);
+        }
+    }
+}

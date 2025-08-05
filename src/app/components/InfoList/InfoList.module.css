@@ -1,0 +1,38 @@
+.InfoList {
+    display: flex;
+    flex-direction: column;
+    gap: var(--gap);
+    color: var(--color);
+
+    .InfoItem::before {
+        margin-right: 0.4rem;
+    }
+
+    /* Type */
+    &.slash {
+        .InfoItem {
+            &::before {
+                content: '-';
+            }
+        }
+    }
+
+    &.bullet {
+        .InfoItem {
+            &::before {
+                content: '•';
+            }
+        }
+    }
+
+    /* Variants */
+    &.dialog {
+        font-size: var(--font-lv8);
+        color: var(--txt-white-thr);
+    }
+
+    .InfoItem {
+        padding-left: 1.1rem;
+        text-indent: -1.1rem;
+    }
+}

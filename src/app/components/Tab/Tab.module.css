@@ -1,0 +1,110 @@
+.TabWrapper {
+    width: 100%;
+}
+
+.TabList {
+    /* Common Base */
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-bottom: 3.2rem;
+
+    /* Position */
+    &.center {
+        justify-content: center;
+    }
+
+    .Tab {
+        font-size: var(--font-lv6);
+        font-weight: 400;
+        line-height: 150%;
+        cursor: pointer;
+        color: var(--txt-dark-sec);
+        transition: all 0.3s ease-in-out;
+
+        &[data-selected] {
+            font-weight: 700;
+            color: var(--txt-dark-pri);
+        }
+    }
+
+    /* Variant */
+    &.default {
+        gap: 1.2rem;
+
+        .Tab {
+            border-radius: 10rem;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 1.2rem 2rem;
+            min-width: 7.6rem;
+            background-color: var(--bg-dark-box);
+
+            &[data-selected] {
+                background-color: var(--pri-main);
+            }
+        }
+    }
+
+    &.noRadiusBox {
+        /* Column */
+        &.col5 {
+            .Tab {
+                flex-grow: 1;
+                flex-shrink: 1;
+                flex-basis: 20%;
+            }
+        }
+
+        .Tab {
+            flex: 1;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: var(--font-lv6);
+            padding: 1.2rem 2rem;
+            min-width: 7.6rem;
+            background-color: var(--bg-dark-box);
+            color: var(--txt-dark-thr);
+            font-weight: 400;
+
+            &[data-selected] {
+                background-color: var(--pri-main);
+                color: var(--txt-dark-pri);
+                font-weight: 700;
+            }
+        }
+    }
+
+    &.line {
+        gap: 2.4rem;
+        position: relative;
+        width: 100%;
+        border-bottom: 0.1rem solid var(--txt-dark-thr);
+
+        .Tab {
+            padding-bottom: 0.8rem;
+            border-bottom: 0.3rem solid transparent;
+
+            &[data-selected] {
+                border-color: var(--pri-light);
+            }
+        }
+    }
+
+    &.noBottomBorder {
+        border-bottom: 0;
+    }
+
+    &.text {
+        gap: 2.4rem;
+    }
+}
+
+.TabPanel {
+    display: flex;
+    gap: 2.4rem;
+    flex-direction: column;
+    width: 100%;
+}

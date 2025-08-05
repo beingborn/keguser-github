@@ -1,0 +1,11 @@
+.borderBox {
+    display: inline-block;
+    border-radius: var(--radius);
+    overflow: hidden;
+    background-color: var(--txt-dark-thr);
+    position: relative;
+
+    > img {
+        object-fit: cover;
+    }
+}

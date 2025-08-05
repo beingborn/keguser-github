@@ -1,0 +1,16 @@
+.LikeButton {
+    /* Position */
+    &.top-left {
+        position: absolute;
+        left: var(--offset);
+        top: var(--offset);
+    }
+    &.top-right {
+        position: absolute;
+        right: var(--offset);
+        top: var(--offset);
+    }
+    &.static {
+        position: static;
+    }
+}

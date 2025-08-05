@@ -1,0 +1,15 @@
+.InfoBox {
+    display: flex;
+    align-items: center;
+    width: 100%;
+
+    .InfoItem {
+        flex: 1;
+        display: flex;
+        justify-content: center;
+
+        &:not(:last-child) {
+            border-right: 0.1rem solid var(--txt-dark-thr);
+        }
+    }
+}

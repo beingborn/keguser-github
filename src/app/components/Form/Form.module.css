@@ -1,0 +1,267 @@
+/* Form Layout */
+.Form,
+.FormGroup {
+    display: flex;
+    gap: 1.2rem;
+    flex-direction: column;
+}
+
+.FormGroup.Row {
+    gap: 1.2rem;
+    align-items: center;
+    flex-wrap: nowrap;
+    flex-direction: row;
+}
+
+.FormGroupDesc {
+    margin-top: -0.4rem;
+}
+
+.FormGroupLabel {
+    &:has(span) {
+        display: flex;
+        flex-direction: column;
+        gap: 0.4rem;
+    }
+
+    span {
+        color: var(--txt-dark-sec);
+        font-weight: 400;
+        font-size: var(--font-lv8);
+    }
+}
+
+/* FormGroup Variants */
+.FormGroup.info {
+    align-items: start;
+
+    .Label,
+    .FormLabel {
+        font-weight: 400;
+        color: var(--txt-dark-sec);
+
+        &.emphasis {
+            color: var(--txt-dark-pri);
+        }
+    }
+}
+
+/* Form Label */
+.Label,
+.FormLabel {
+    font-weight: 700;
+    color: var(--txt-dark-sec);
+
+    &:has(input[type='checkbox'], input[type='radio']) {
+        display: inline-flex;
+        gap: 0.5rem;
+        align-items: center;
+    }
+
+    &.required::after {
+        margin-left: 0.2rem;
+        color: var(--err-600);
+        content: '*';
+    }
+}
+
+/* Input Select Base */
+.Input {
+    min-width: 28rem;
+
+    &:disabled,
+    &:read-only,
+    &:read-only:focus {
+        background-color: var(--bg-dark-card);
+        color: var(--txt-dark-disabled);
+        cursor: default;
+    }
+
+    &.singleAction {
+        padding-right: 4.8rem;
+    }
+    &.multiAction {
+        padding-right: 7.4rem;
+    }
+}
+
+.InputLabel {
+    position: absolute;
+    top: 50%;
+    left: 1.6rem;
+    font-size: 0;
+    transform: translateY(-50%);
+
+    > span {
+        display: inline-block;
+        position: relative;
+        width: 100%;
+        height: 100%;
+
+        &::after {
+            display: inline-block;
+            margin-left: 1.2rem;
+            position: absolute;
+            top: 50%;
+            width: 0.1rem;
+            height: 2rem;
+            background-color: var(--txt-dark-thr);
+            content: '';
+            transform: translateY(-50%);
+        }
+    }
+}
+
+.Select {
+    background-image: url('/svg/ico_arrow_down.svg');
+    background-repeat: no-repeat;
+    background-position: right 1.6rem center;
+
+    /* Size */
+    &.sm {
+        min-width: 9rem;
+    }
+
+    &.lg {
+        min-width: 14.5rem;
+        background-size: 3.2rem auto;
+    }
+
+    /* Theme */
+    &.theme-white {
+        color: var(--txt-white-thr);
+        background-image: url(/svg/ico_arrow_down_black.svg);
+        background-position: right 0 center;
+        background-size: 2.4rem auto;
+    }
+}
+
+.Select,
+.Input {
+    border: 0.1rem solid transparent;
+    width: 100%;
+    background-color: var(--bg-dark-box);
+    color: var(--txt-dark-pri);
+    transition: 0.3s ease-in-out;
+    border-radius: 1.2rem;
+    text-overflow: ellipsis;
+    background-size: 2rem auto;
+
+    &.sm {
+        height: 3.6rem;
+        padding: 0 4rem 0 1.6rem;
+    }
+
+    &.lg {
+        padding: 1.8rem 1.6rem;
+        height: 6rem;
+        font-weight: 600;
+    }
+
+    &.error,
+    &.error:focus {
+        border: 0.1rem solid var(--point-red);
+    }
+
+    &::-webkit-calendar-picker-indicator {
+        cursor: pointer;
+    }
+
+    &:focus {
+        border: 0.1rem solid var(--pri-main);
+    }
+
+    &.table {
+        padding: 0;
+        height: 2.4rem;
+        background-color: transparent;
+        font-size: var(--font-lv7);
+        font-weight: 400;
+        border-radius: 0;
+    }
+
+    &.filter {
+        min-width: 5.7rem;
+        padding: 0 2.4rem 0 0;
+        background-color: transparent;
+        color: var(--txt-dark-sec);
+        font-size: var(--font-lv8);
+        border-radius: 0;
+        background-position: center right 0;
+    }
+}
+
+/* Form Wrapper */
+.FormWrapper {
+    position: relative;
+
+    /* wrapSize */
+    &.fixedWidth {
+        width: 56rem;
+    }
+
+    &.half {
+        width: 50%;
+        max-width: none;
+    }
+    &.full {
+        width: 100%;
+        max-width: none;
+    }
+    &.grow {
+        flex-grow: 1;
+        max-width: none;
+    }
+
+    /* BoardFilter */
+    &.BoardFilterItem {
+        min-width: 15.4rem;
+    }
+
+    &:has(.InputLabel) .Input {
+        padding-left: 6.4rem;
+    }
+
+    .InputActions {
+        position: absolute;
+        top: 50%;
+        right: 1.6rem;
+        transform: translateY(-50%);
+    }
+
+    .Timer {
+        position: absolute;
+        top: 50%;
+        right: 5.6rem;
+        color: var(--point-pink-main);
+        transform: translateY(-50%);
+    }
+
+    &:has(select) {
+        display: flex;
+        gap: 1.2rem;
+        align-items: center;
+    }
+}
+
+.FormWithButton {
+    > button {
+        align-self: stretch;
+    }
+
+    .FormWrapper {
+        flex-grow: 1;
+    }
+}
+
+/* State */
+p.error {
+    margin-top: 0.4rem;
+    color: var(--point-red-main);
+}
+.Error {
+    color: var(--err-600);
+}
+.Description {
+    color: var(--gray-600);
+}
